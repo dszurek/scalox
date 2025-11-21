@@ -1,0 +1,20 @@
+{
+  "name": "scala-cli",
+  "argv": [
+    "C:\\Users\\dszur\\AppData\\Local\\Coursier\\data\\bin\\.scala-cli.aux.exe",
+    "bsp",
+    "--json-options",
+    "C:\\Users\\dszur\\OneDrive - The University of Alabama\\School\\Classwork\\CS 503\\lox\\.scala-build\\ide-options-v2.json",
+    "--json-launcher-options",
+    "C:\\Users\\dszur\\OneDrive - The University of Alabama\\School\\Classwork\\CS 503\\lox\\.scala-build\\ide-launcher-options.json",
+    "--envs-file",
+    "C:\\Users\\dszur\\OneDrive - The University of Alabama\\School\\Classwork\\CS 503\\lox\\.scala-build\\ide-envs.json",
+    "C:\\Users\\dszur\\OneDrive - The University of Alabama\\School\\Classwork\\CS 503\\lox"
+  ],
+  "version": "1.9.1",
+  "bspVersion": "2.1.1",
+  "languages": [
+    "scala",
+    "java"
+  ]
+}

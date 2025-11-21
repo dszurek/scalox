@@ -1,0 +1,73 @@
+// Test inheritance and super
+print "=== Inheritance Test ===";
+
+class Animal {
+  init(name) {
+    this.name = name;
+  }
+
+  speak() {
+    print "Animal speaks:";
+    print this.name;
+  }
+
+  eat() {
+    print "Eating:";
+    print this.name;
+  }
+}
+
+class Dog < Animal {
+  init(name, breed) {
+    super.init(name);
+    this.breed = breed;
+  }
+
+  speak() {
+    print "Dog barks:";
+    print this.name;
+  }
+
+  wagTail() {
+    print "Wagging tail:";
+    print this.name;
+  }
+
+  describe() {
+    print "Dog name:";
+    print this.name;
+    print "Breed:";
+    print this.breed;
+  }
+}
+
+class Cat < Animal {
+  speak() {
+    print "Cat meows:";
+    print this.name;
+  }
+
+  purr() {
+    print "Purring:";
+    print this.name;
+  }
+}
+
+var generic = Animal("Generic");
+generic.speak();
+generic.eat();
+
+print "";
+
+var rex = Dog("Rex", "Golden Retriever");
+rex.speak();
+rex.eat();
+rex.wagTail();
+rex.describe();
+
+print "";
+
+var whiskers = Cat("Whiskers");
+whiskers.speak();
+whiskers.eat();
+whiskers.purr();

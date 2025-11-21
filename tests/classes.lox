@@ -1,0 +1,38 @@
+// Test basic class instantiation and properties
+print "=== Basic Classes Test ===";
+
+class Person {
+  init(name, age) {
+    this.name = name;
+    this.age = age;
+  }
+
+  greet() {
+    print "Hello from:";
+    print this.name;
+    print "Age:";
+    print this.age;
+  }
+
+  birthday() {
+    this.age = this.age + 1;
+    print "Happy birthday!";
+    print this.name;
+    print "New age:";
+    print this.age;
+  }
+}
+
+var alice = Person("Alice", 30);
+alice.greet();
+alice.birthday();
+
+print "";
+var bob = Person("Bob", 25);
+bob.greet();
+
+print "";
+print "Alice name:";
+print alice.name;
+print "Bob age:";
+print bob.age;

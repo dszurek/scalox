@@ -1,0 +1,75 @@
+// Comprehensive test combining multiple features
+print "=== Comprehensive Feature Test ===";
+
+class Shape {
+  init(color) {
+    this.color = color;
+  }
+
+  describe() {
+    print "Color:";
+    print this.color;
+  }
+
+  area() {
+    return 0;
+  }
+}
+
+class Rectangle < Shape {
+  init(color, width, height) {
+    super.init(color);
+    this.width = width;
+    this.height = height;
+  }
+
+  describe() {
+    print "Rectangle:";
+    super.describe();
+  }
+
+  area() {
+    return this.width * this.height;
+  }
+}
+
+class Square < Rectangle {
+  init(color, size) {
+    super.init(color, size, size);
+  }
+
+  describe() {
+    print "Square, side:";
+    print this.width;
+    print "Color:";
+    print this.color;
+  }
+}
+
+var shape = Shape("red");
+shape.describe();
+print "Area:";
+print shape.area();
+
+print "";
+
+var rect = Rectangle("blue", 5, 10);
+rect.describe();
+print "Area:";
+print rect.area();
+
+print "";
+
+var square = Square("green", 7);
+square.describe();
+print "Area:";
+print square.area();
+
+print "";
+print "Square properties:";
+print "Color:";
+print square.color;
+print "Width:";
+print square.width;
+print "Height:";
+print square.height;

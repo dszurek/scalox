@@ -1,0 +1,34 @@
+// Test super method calls
+print "=== Super Method Test ===";
+
+class Base {
+  init(value) {
+    this.value = value;
+  }
+
+  method() {
+    print "Base method, value:";
+    print this.value;
+    return this.value;
+  }
+}
+
+class Derived < Base {
+  init(value, extra) {
+    super.init(value);
+    this.extra = extra;
+  }
+
+  method() {
+    print "Derived method called";
+    var result = super.method();
+    print "Extra value:";
+    print this.extra;
+    return result + this.extra;
+  }
+}
+
+var obj = Derived(10, 5);
+var total = obj.method();
+print "Total:";
+print total;

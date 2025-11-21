@@ -1,0 +1,43 @@
+// Test initializer behavior
+print "=== Initializer Test ===";
+
+class WithInit {
+  init(value) {
+    print "Initializing with:";
+    print value;
+    this.value = value;
+  }
+}
+
+class NoInit {
+}
+
+var a = WithInit(42);
+print "Value:";
+print a.value;
+
+print "";
+
+var b = NoInit();
+b.data = "dynamic";
+print "Dynamic data:";
+print b.data;
+
+print "";
+
+// Test that init returns this
+class ReturnTest {
+  init() {
+    this.x = 10;
+  }
+
+  notInit() {
+    return 99;
+  }
+}
+
+var rt = ReturnTest();
+print "X value:";
+print rt.x;
+print "Method return:";
+print rt.notInit();

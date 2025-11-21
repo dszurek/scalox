@@ -1,0 +1,46 @@
+// Test method binding and this
+print "=== Method Binding Test ===";
+
+class Counter {
+  init() {
+    this.count = 0;
+  }
+
+  increment() {
+    this.count = this.count + 1;
+    return this.count;
+  }
+
+  reset() {
+    this.count = 0;
+  }
+
+  getCount() {
+    return this.count;
+  }
+}
+
+var c1 = Counter();
+var c2 = Counter();
+
+print "C1 count:";
+print c1.getCount();
+print "C2 count:";
+print c2.getCount();
+
+c1.increment();
+c1.increment();
+c1.increment();
+
+c2.increment();
+
+print "C1 after increments:";
+print c1.getCount();
+print "C2 after increments:";
+print c2.getCount();
+
+c1.reset();
+print "C1 after reset:";
+print c1.getCount();
+print "C2 unchanged:";
+print c2.getCount();
